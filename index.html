@@ -253,7 +253,7 @@ main>nav a[href="#design"] svg{height:calc(var(--glyph,clamp(12px,3.95vw,17px)) 
 .scene img:last-child{left:auto;right:3%;bottom:auto;top:11%;transform:rotate(13deg)}
 .chapters,.identity,.faces{display:flex;gap:10px;align-items:center;justify-content:space-between}
 .story .cover p span{display:block}
-.story .cover strong{display:inline;font-size:1.32em;font-weight:750;line-height:1.4;margin-inline:2px;color:#a63a00}
+.story .cover strong{display:inline;font-size:1.32em;font-weight:750;line-height:1.4;margin-inline:2px;color:#FF7B6F}
 .story .cover span+span strong{color:#5037b1}
 .story .chapters a{flex:1;position:relative;padding:14px clamp(8px,2.8vw,13px);background:#fff0e8;color:#a63a00;font-size:20px;font-weight:700;border-radius:19px 6px 19px 19px}
 .story .chapters a+a{color:#5037b1;background:#f0edff}
@@ -333,8 +333,11 @@ main>nav a[href="#design"] svg{height:calc(var(--glyph,clamp(12px,3.95vw,17px)) 
 .story .folio{font-size:14px}
 .story .scene{margin:0 auto 18px}
 .story section{margin-top:36px;padding:32px 0 0}
-.story section .folio{color:#8755cd}
-.story section:nth-of-type(odd) .folio{color:#c05018}
+.story section .folio{display:flex;align-items:center;gap:12px;font-size:16px;line-height:24px;font-weight:700;letter-spacing:.04em;color:#8050fa}
+.story .chapter-number{display:flex;align-items:center;justify-content:center;width:29px;font-size:0;line-height:0;letter-spacing:0}
+.story .chapter-number svg{height:18px;width:auto}
+.story section .folio span[aria-hidden]{font-weight:500;opacity:.65}
+.story section:nth-of-type(odd) .folio{color:#f65e12}
 .story .palette{display:grid;grid-template-columns:repeat(3,1fr);margin:22px 0 0;gap:8px;text-align:center;font-size:15px;font-weight:500}
 .story .palette span:before{content:"";display:block;width:74%;max-width:94px;aspect-ratio:1;margin:0 auto 10px;border-radius:50% 13% 50% 50%;background:#fe5b04}
 .story .palette span:nth-child(2):before{background:#fff0e8}
@@ -538,7 +541,7 @@ names.forEach((s,i)=&gt;{let l=document.createElement(&#x27;span&#x27;);l.textCo
     <a href="#honor" aria-label="活力，动态、明快、趣味，体验荣誉榜">活力<span><em>动态</em><em>明快</em><em>趣味</em></span></a>
   </div>
   <section>
-    <div class="folio">01　/　形</div>
+    <div class="folio"><span class="chapter-number">01<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1023 718" aria-hidden="true"><path fill="currentColor" d="M268 716Q207 716 158 701Q108 685 74 645Q39 604 21 535Q2 465 2 358Q2 251 21 182Q39 113 74 73Q108 33 158 18Q207 2 268 2Q329 2 379 18Q428 33 462 73Q496 113 515 182Q533 251 533 358Q533 465 515 535Q496 604 462 645Q428 685 379 701Q329 716 268 716ZM268 554Q292 554 308 546Q323 538 332 517Q341 495 345 457Q349 419 349 359Q349 299 345 261Q341 222 332 200Q323 178 308 170Q292 162 268 162Q245 162 230 170Q214 178 205 200Q195 222 191 261Q187 299 187 359Q187 419 191 457Q195 495 205 517Q214 538 230 546Q245 554 268 554ZM830 181L662 214L662 54L874 12L1021 12L1021 706L830 706Z"/></svg></span><span aria-hidden="true">/</span>图形</div>
     <h2>把鲸尾变成一个拥抱</h2>
     <p>鲸尾的两道弧线，是云悦标志最鲜明的特征。我把它们提取出来，作为「季度之星」的人像边框。弧线沿着肩膀向上延伸，像给获奖的同事一个温暖的拥抱。</p>
     <div class="identity"><div><svg class="whale" viewBox="0 0 32 32" aria-hidden="true"><path d="M2.90909 16C6.54545 22.5455 16.7273 23.2727 18.1818 14.5455C18.9091 8 22.5455 4.36364 29.0909 4.36364V15.2727C29.0909 30.5455 6.54545 33.4545 2.90909 16Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
@@ -549,13 +552,13 @@ names.forEach((s,i)=&gt;{let l=document.createElement(&#x27;span&#x27;);l.textCo
     <p>这枚鲸尾也成了云悦的超级符号。完整的图形用作积分代币图标，取一侧的弧线就能勾出「领取积分」按钮的轮廓。</p>
   </section>
   <section>
-    <div class="folio">02　/　色</div>
+    <div class="folio"><span class="chapter-number">02<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1124 718" aria-hidden="true"><path fill="currentColor" d="M268 716Q207 716 158 701Q108 685 74 645Q39 604 21 535Q2 465 2 358Q2 251 21 182Q39 113 74 73Q108 33 158 18Q207 2 268 2Q329 2 379 18Q428 33 462 73Q496 113 515 182Q533 251 533 358Q533 465 515 535Q496 604 462 645Q428 685 379 701Q329 716 268 716ZM268 554Q292 554 308 546Q323 538 332 517Q341 495 345 457Q349 419 349 359Q349 299 345 261Q341 222 332 200Q323 178 308 170Q292 162 268 162Q245 162 230 170Q214 178 205 200Q195 222 191 261Q187 299 187 359Q187 419 191 457Q195 495 205 517Q214 538 230 546Q245 554 268 554ZM616 549Q693 486 750 438Q806 390 844 354Q881 317 899 289Q917 260 917 236Q917 194 897 176Q876 157 816 157Q781 157 742 164Q702 171 654 189L654 34Q697 18 750 10Q803 2 858 2Q981 2 1048 52Q1115 102 1115 197Q1115 236 1109 269Q1103 301 1082 336Q1061 370 1020 412Q979 453 909 508L861 546L861 552L1122 552L1122 706L616 706Z"/></svg></span><span aria-hidden="true">/</span>色彩</div>
     <h2>温暖的橙，也能清新有活力</h2>
     <p>我用品牌橙点亮「领取积分」，用浅杏色托住「送祝贺」。再把单一的品牌橙拓展成从橙红到浅杏的渐变，让色彩流动起来，画面也多了一份活力。</p>
     <div class="palette"><span>主色</span><span>辅色</span><span>渐变色</span></div>
   </section>
   <section>
-    <div class="folio">03　/　质</div>
+    <div class="folio"><span class="chapter-number">03<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1110 718" aria-hidden="true"><path fill="currentColor" d="M268 716Q207 716 158 701Q108 685 74 645Q39 604 21 535Q2 465 2 358Q2 251 21 182Q39 113 74 73Q108 33 158 18Q207 2 268 2Q329 2 379 18Q428 33 462 73Q496 113 515 182Q533 251 533 358Q533 465 515 535Q496 604 462 645Q428 685 379 701Q329 716 268 716ZM268 554Q292 554 308 546Q323 538 332 517Q341 495 345 457Q349 419 349 359Q349 299 345 261Q341 222 332 200Q323 178 308 170Q292 162 268 162Q245 162 230 170Q214 178 205 200Q195 222 191 261Q187 299 187 359Q187 419 191 457Q195 495 205 517Q214 538 230 546Q245 554 268 554ZM795 716Q744 716 707 713Q669 710 636 703L636 544Q674 552 707 557Q740 561 780 561Q805 561 828 559Q851 556 869 549Q886 541 896 527Q906 512 906 488Q906 467 895 454Q884 441 865 434Q845 426 818 424Q791 421 758 421L706 421L706 278L757 278Q787 278 813 277Q838 276 857 270Q875 263 886 250Q897 236 897 211Q897 192 889 181Q880 169 865 163Q850 157 830 155Q810 153 788 153Q755 153 719 159Q683 165 657 173L657 23Q669 19 687 16Q704 12 726 9Q747 6 771 4Q794 2 817 2Q876 2 926 11Q976 20 1013 43Q1049 65 1070 103Q1090 141 1090 198Q1090 243 1068 282Q1045 321 987 341L987 347Q1044 360 1076 404Q1108 448 1108 508Q1108 565 1087 605Q1066 644 1026 669Q986 694 928 705Q870 716 795 716Z"/></svg></span><span aria-hidden="true">/</span>质感</div>
     <h2>毛玻璃让眼睛戴上了一层柔光滤镜</h2>
     <p>我选用当下流行的毛玻璃质感，想留下清晨阳光的温度。透过半透明的卡片，云朵的边缘柔和了，暖黄的光还在，文字和图标也依然清晰。</p>
     <div class="material" aria-hidden="true"><i></i><div><i class="coin"><svg class="whale" viewBox="0 0 32 32" aria-hidden="true"><path d="M2.90909 16C6.54545 22.5455 16.7273 23.2727 18.1818 14.5455C18.9091 8 22.5455 4.36364 29.0909 4.36364V15.2727C29.0909 30.5455 6.54545 33.4545 2.90909 16Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
@@ -563,7 +566,7 @@ names.forEach((s,i)=&gt;{let l=document.createElement(&#x27;span&#x27;);l.textCo
 </svg></i><b>+50<small>点</small></b></div></div>
   </section>
   <section>
-    <div class="folio">04　/　动</div>
+    <div class="folio"><span class="chapter-number">04<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1137 718" aria-hidden="true"><path fill="currentColor" d="M268 716Q207 716 158 701Q108 685 74 645Q39 604 21 535Q2 465 2 358Q2 251 21 182Q39 113 74 73Q108 33 158 18Q207 2 268 2Q329 2 379 18Q428 33 462 73Q496 113 515 182Q533 251 533 358Q533 465 515 535Q496 604 462 645Q428 685 379 701Q329 716 268 716ZM268 554Q292 554 308 546Q323 538 332 517Q341 495 345 457Q349 419 349 359Q349 299 345 261Q341 222 332 200Q323 178 308 170Q292 162 268 162Q245 162 230 170Q214 178 205 200Q195 222 191 261Q187 299 187 359Q187 419 191 457Q195 495 205 517Q214 538 230 546Q245 554 268 554ZM1135 576L1065 576L1065 706L883 706L883 576L589 576L589 399L850 12L1065 12L1065 417L1135 417ZM883 417L883 207L877 207L749 411L749 417Z"/></svg></span><span aria-hidden="true">/</span>动效</div>
     <h2>让互动增加活人感</h2>
     <p>拖动滑条时，表情和颜色跟着指尖变。停在「还行」，小水滴安静地眨眼。再往右滑两格，星星才在整条滑轨里亮起来。我想把这份小小的庆祝交给员工自己触发。</p>
     <div class="faces" aria-label="从很糟到很棒的五种心情"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120"><g class="body"><path fill="#279FEA" d="M24 102Q24 87 16 76C-3 35 37 7 87 14Q78 32 84 35C107 31 112 54 97 61Q104 103 94 103Z"/><g fill="#142034" stroke="#142034" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(-7 4)"><g class="eyes"><circle cx="51" cy="52" r="2"/><circle cx="70" cy="52" r="2"/></g><path fill="none" d="M51 70Q59 59 66 69M66 41l7 2"/></g>
@@ -575,7 +578,7 @@ names.forEach((s,i)=&gt;{let l=document.createElement(&#x27;span&#x27;);l.textCo
     <a href="#care" class="try" data-story-mood>试试心情滑条　→</a>
   </section>
   <section>
-    <div class="folio">05　/　文</div>
+    <div class="folio"><span class="chapter-number">05<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1121 718" aria-hidden="true"><path fill="currentColor" d="M268 716Q207 716 158 701Q108 685 74 645Q39 604 21 535Q2 465 2 358Q2 251 21 182Q39 113 74 73Q108 33 158 18Q207 2 268 2Q329 2 379 18Q428 33 462 73Q496 113 515 182Q533 251 533 358Q533 465 515 535Q496 604 462 645Q428 685 379 701Q329 716 268 716ZM268 554Q292 554 308 546Q323 538 332 517Q341 495 345 457Q349 419 349 359Q349 299 345 261Q341 222 332 200Q323 178 308 170Q292 162 268 162Q245 162 230 170Q214 178 205 200Q195 222 191 261Q187 299 187 359Q187 419 191 457Q195 495 205 517Q214 538 230 546Q245 554 268 554ZM806 716Q758 716 723 713Q687 710 649 703L649 544Q667 548 683 551Q698 554 714 557Q729 559 746 560Q763 561 786 561Q813 561 837 558Q861 555 879 547Q897 538 908 523Q918 508 918 484Q918 438 887 424Q856 409 796 409Q760 409 718 414Q676 418 641 424L692 12L1076 12L1076 170L845 170L828 276Q846 272 862 271Q877 269 897 269Q1010 269 1065 323Q1119 377 1119 485Q1119 602 1037 659Q955 716 806 716Z"/></svg></span><span aria-hidden="true">/</span>文本</div>
     <h2>标题说动作，卡片写心意</h2>
     <p>我把要做的事浓缩成一句标题，让员工一眼就知道点进去能做什么。副文案多留一点空间，说说同事做了什么、帮到了谁，让祝贺更有温度。</p>
     <div class="rewrite"><div>公司记得你<i>→</i><b>关怀领积分</b></div><div>拾级而上<i>→</i><b>十周年快乐</b></div><div>他们值得你的掌声<i>→</i><b>给同事祝贺</b></div></div>
